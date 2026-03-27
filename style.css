@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Main Banner */
+.main {
+    background-image: url('https://dkr0pu7ej5xex.cloudfront.net/wp-content/uploads/2017/04/24135159/Netflix-Background.jpg');
+    height: 50rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.main .box {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.69);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 75vw;
+    margin: auto;
+    padding-top: 16px;
+    height: 62px;
+    position: relative;
+    z-index: 2;
+}
+
+nav img {
+    width: 150px;
+}
+
+nav div {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-red-sm {
+    background-color: red;
+    border: none;
+    font-weight: bold;
+}
+
+.btn:hover,
+button:hover {
+    background-color: #e50914;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1.2rem;
+    position: relative;
+    z-index: 2;
+    padding: 0 2rem;
+}
+
+.hero span {
+    font-size: 1.4rem;
+    max-width: 800px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.hero-buttons input {
+    flex: 1 1 300px;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+}
+
+.red-btn {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+}
+
+/* Section Separation */
+.separation {
+    height: 8px;
+    background-color: #222;
+}
+
+/* Content Sections */
+section.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+section.first>div {
+    flex: 1 1 400px;
+}
+
+section.first span {
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+section.first span:first-child {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Image + Video combo */
+.sec-img {
+    position: relative;
+    max-width: 500px;
+}
+
+.sec-img img {
+    width: 100%;
+    height: auto;
+    z-index: 2;
+    position: relative;
+}
+
+.sec-img video {
+    position: absolute;
+    top: 20%;
+    left: 13%;
+    width: 74%;
+    z-index: 1;
+}
+
+/* FAQ Section */
+.faq {
+    max-width: 800px;
+    margin: 4rem auto;
+    padding: 1rem;
+}
+
+.faq h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+details {
+    background-color: #303030;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+summary {
+    font-size: 1.1rem;
+    font-weight: bold;
+    outline: none;
+}
+
+details[open] summary {
+    color: red;
+}
+
+details p {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+    line-height: 1.4rem;
+}
+
+/* Footer */
+footer {
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: #aaa;
+    background-color: #000;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 2rem 0;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    margin: 1rem;
+}
+
+.footer-item a {
+    color: #aaa;
+    margin-bottom: 0.5rem;
+    text-decoration: none;
+}
+
+.footer-item a:hover {
+    text-decoration: underline;
+}
+
+.final {
+    margin-top: 1rem;
+}
+
+.last-btn {
+    background: transparent;
+    color: #aaa;
+    border: 1px solid #aaa;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+}
